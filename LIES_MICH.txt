@@ -1,0 +1,63 @@
+WALLACE – Demo 0.1
+==================
+
+Schottland, 1297. Ein brutales Action-Spiel von oben: schnell, tödlich,
+ein Treffer und du bist tot. Sterben gehört dazu: R drückt dich sofort
+zurück an den Anfang des Gebiets.
+
+Enthält drastische Gewalt.
+
+Die Demo hat zwei Level (7 Gebiete) mit Zwischensequenzen und dauert
+etwa 30 bis 60 Minuten. In jedem Gebiet ist ein Andenken versteckt.
+
+
+STARTEN
+-------
+
+Mac:
+  Wallace.app doppelklicken. Weil die App nicht bei Apple registriert ist,
+  meldet macOS beim ersten Start, dass es die App nicht prüfen kann.
+  Dann:  Systemeinstellungen > Datenschutz & Sicherheit > ganz unten
+  "Dennoch öffnen" klicken (bei älteren macOS: Rechtsklick auf die App >
+  Öffnen). Danach startet sie normal.
+
+Windows:
+  Wallace.exe doppelklicken. Erscheint "Der Computer wurde durch Windows
+  geschützt", auf "Weitere Informationen" und dann "Trotzdem ausführen"
+  klicken.
+
+
+STEUERUNG
+---------
+
+  Bewegen ............ WASD
+  Zielen ............. Maus
+  Angreifen .......... Linksklick
+  Aufheben / Werfen .. Rechtsklick oder E
+  Weit blicken ....... Leertaste halten
+  Neustart ........... R
+  Pause .............. Esc
+  Vollbild ........... F11 (Mac: Cmd+F)
+
+  Controller geht auch: linker Stick bewegen, rechter Stick zielen,
+  RT angreifen, A aufheben, Y Neustart, Start Pause.
+
+Tipps: Fäuste schlagen nur nieder, also nachsetzen. Türen auftreten
+wirft Gegner dahinter um. Waffen kann man werfen. Nachts bist du im
+Schatten fast unsichtbar, im Feuerschein nicht. Erwisch den Hornbläser,
+bevor er bläst.
+
+
+FEEDBACK
+--------
+
+Danke fürs Testen! Am meisten hilft mir ehrliches Feedback, gern auch
+nur Stichworte:
+
+  1. Wie fühlt sich das Kämpfen an (Tempo, Treffen, Steuerung)?
+  2. Zu leicht, genau richtig oder zu schwer? Wo bist du oft gestorben?
+  3. Wo wusstest du nicht weiter oder warst genervt?
+  4. Wie wirken Story, Musik und Grafik?
+  5. Wie viele Andenken hast du gefunden?
+  6. Würdest du mehr davon spielen wollen?
+  7. Fehler oder Abstürze? Was hast du gerade gemacht?
